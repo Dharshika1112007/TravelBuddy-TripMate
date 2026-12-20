@@ -41,7 +41,7 @@ function Expenses() {
 
   const fetchTrips = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/trips", {
+      const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/trips", {
         headers: getAuthHeaders()
       });
 
@@ -67,7 +67,7 @@ function Expenses() {
   const fetchExpenses = async (tripId) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/trips/${tripId}/expenses`,
+        `https://travelbuddy-tripmate.onrender.com/api/trips/${tripId}/expenses`,
         {
           headers: getAuthHeaders()
         }
@@ -139,7 +139,7 @@ function Expenses() {
       setLoading(true);
 
       const response = await fetch(
-        `http://localhost:5000/api/trips/${selectedTrip}/expenses`,
+        `https://travelbuddy-tripmate.onrender.com/api/trips/${selectedTrip}/expenses`,
         {
           method: "POST",
           headers: {

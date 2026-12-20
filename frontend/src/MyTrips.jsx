@@ -17,7 +17,7 @@ function MyTrips() {
 
       const token = localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:5000/api/trips", {
+      const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/trips", {
         headers: {
           Authorization: `Bearer ${token}`
         }
@@ -56,7 +56,7 @@ function MyTrips() {
       setMessages((prev) => ({ ...prev, [tripId]: "" }));
 
       const response = await fetch(
-        `http://localhost:5000/api/trips/${tripId}/invitations`,
+        `https://travelbuddy-tripmate.onrender.com/api/trips/${tripId}/invitations`,
         {
           method: "POST",
           headers: {

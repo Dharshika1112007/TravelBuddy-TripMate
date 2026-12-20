@@ -37,7 +37,7 @@ export default function ItemizedExpense() {
   useEffect(() => {
     async function loadTrips() {
       try {
-        const response = await fetch("http://localhost:5000/api/trips", {
+        const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/trips", {
           headers: getAuthHeaders()
         });
 
@@ -85,7 +85,7 @@ export default function ItemizedExpense() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/trips/${selectedTrip}/expenses`,
+        `https://travelbuddy-tripmate.onrender.com/api/trips/${selectedTrip}/expenses`,
         {
           headers: getAuthHeaders()
         }
@@ -179,7 +179,7 @@ export default function ItemizedExpense() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/trips/${selectedTrip}/itemized-expenses`,
+        `https://travelbuddy-tripmate.onrender.com/api/trips/${selectedTrip}/itemized-expenses`,
         {
           method: "POST",
           headers: {

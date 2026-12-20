@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Users, Wallet } from "lucide-react";
 
-const API = "http://localhost:5000";
+const API = "https://travelbuddy-tripmate.onrender.com";
 
 function getAuthHeaders() {
   return {

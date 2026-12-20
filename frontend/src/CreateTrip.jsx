@@ -60,7 +60,7 @@ function CreateTrip() {
     try {
       const token = localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:5000/api/trips", {
+      const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/trips", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

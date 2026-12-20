@@ -16,7 +16,7 @@ function Auth({ onAuthSuccess }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/auth/${isLogin ? "login" : "signup"}`,
+        `https://travelbuddy-tripmate.onrender.com/api/auth/${isLogin ? "login" : "signup"}`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

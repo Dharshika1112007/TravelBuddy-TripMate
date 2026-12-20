@@ -132,7 +132,7 @@ function Dashboard({ onCreateTrip, token }) {
   useEffect(() => {
     async function loadTrips() {
       try {
-        const response = await fetch("http://localhost:5000/api/trips", {
+        const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/trips", {
           headers: {
             Authorization: `Bearer ${token}`
           }
@@ -172,12 +172,12 @@ function Dashboard({ onCreateTrip, token }) {
 
       try {
         const [balanceResponse, expenseResponse] = await Promise.all([
-          fetch(`http://localhost:5000/api/trips/${selectedTrip}/balances`, {
+          fetch(`https://travelbuddy-tripmate.onrender.com/api/trips/${selectedTrip}/balances`, {
             headers: {
               Authorization: `Bearer ${token}`
             }
           }),
-          fetch(`http://localhost:5000/api/trips/${selectedTrip}/expenses`, {
+          fetch(`https://travelbuddy-tripmate.onrender.com/api/trips/${selectedTrip}/expenses`, {
             headers: {
               Authorization: `Bearer ${token}`
             }
@@ -437,7 +437,7 @@ function App() {
 
     async function loadNotifications() {
       try {
-        const response = await fetch("http://localhost:5000/api/invitations", {
+        const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/invitations", {
           headers: {
             Authorization: `Bearer ${token}`
           }

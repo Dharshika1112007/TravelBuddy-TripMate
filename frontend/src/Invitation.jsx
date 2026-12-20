@@ -16,7 +16,7 @@ function Invitations() {
     setError("");
 
     try {
-      const response = await fetch("http://localhost:5000/api/invitations", {
+      const response = await fetch("https://travelbuddy-tripmate.onrender.com/api/invitations", {
         headers: {
           Authorization: `Bearer ${token}`
         }
@@ -43,7 +43,7 @@ function Invitations() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/invitations/${id}/${action}`,
+        `https://travelbuddy-tripmate.onrender.com/api/invitations/${id}/${action}`,
         {
           method: "PUT",
           headers: {
